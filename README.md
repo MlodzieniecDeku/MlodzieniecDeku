@@ -1,4 +1,6 @@
-## Hello world.
+<p align="center">
+  <samp>Hello world.</samp>
+</p>
 
 <!--
 **MlodzieniecDeku/MlodzieniecDeku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
